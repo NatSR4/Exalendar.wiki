@@ -1,0 +1,1 @@
+Currently, we have an SQL set up for the program to keep track of user information. We have a simple login page, calendar page, and the main page with settings. 
