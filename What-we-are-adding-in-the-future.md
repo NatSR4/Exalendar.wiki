@@ -1,0 +1,1 @@
+For this application, our group needs to finish the design for the login page, calendar page, and main page. We also need to start creating our API for RPI's courses and instructor information. After finishing the student side of the calendar we will need to implement certain changes so the instructors can add their course information to the calendar. 
