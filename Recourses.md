@@ -1,4 +1,4 @@
-These are all of the recourses our team used to build this project. 
+# These are all of the recourses our team used to build this project. 
 
 These websites teach JavaScript:
 > https://youtu.be/PkZNo7MFNFg
