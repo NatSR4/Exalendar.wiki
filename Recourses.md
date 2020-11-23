@@ -1,7 +1,8 @@
 # These are all of the recourses our team used to build this project. 
 
 These websites teach JavaScript:
-> https://youtu.be/PkZNo7MFNFg
+> https://youtu.be/PkZNo7MFNFg 
+>
 > www.javascripttutorial.net
 
 This website was used to learn about how to get the current real-time and date using JavaScript:
@@ -9,7 +10,9 @@ This website was used to learn about how to get the current real-time and date u
 
 These websites contain information about how to use Node JS:
 > https://nodejs.org/en/
+>
 > https://www.youtube.com/watch?v=RLtyhwFtXQA
+>
 > https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46
 
 This website contains information about how to create a todo list:
