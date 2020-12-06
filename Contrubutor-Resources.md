@@ -21,3 +21,5 @@ This website contains information about how to create a todo list:
 This website shows how to create a recurring event for a calendar:
 > https://stackoverflow.com/questions/5183630/calendar-recurring-repeating-events-best-storage-method
 
+This is a direct link to a readme for further information on the Exalendar Database:
+> https://github.com/NatSR4/Exalendar/blob/3ce1dbfebe3a5a8c962ac64f51b18125f8b5bdaa/Database/DatabaseReadMe.txt 
