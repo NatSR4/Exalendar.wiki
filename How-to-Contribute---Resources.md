@@ -8,7 +8,7 @@ Please be descriptive with your pull requests:
 * Include screenshots for UI changes if necessary.
 * Include comments within the code
 
-# These are all of the resources our team used to build this project. 
+### These are all of the resources our team used to build this project. 
 
 These websites teach JavaScript:
 > https://youtu.be/PkZNo7MFNFg 
