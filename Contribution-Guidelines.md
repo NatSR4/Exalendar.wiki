@@ -8,4 +8,4 @@ Please be descriptive with your pull requests:
 * Include screenshots for UI changes if necessary.
 * Include comments within the code
 
-A list of resources that may be helpful can be found [here](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources)
+A list of resources that may be helpful can be found [here](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources).
