@@ -6,6 +6,6 @@ Please be descriptive with your pull requests:
 * In the title, describe the request with its type (Bug fix, Feature, etc.).
 * Explain what exactly was changed and why in the details (refer to the respective issue if possible).
 * Include screenshots for UI changes if necessary.
-* Include comments within the code
+* Include comments within the code.
 
-A list of resources that may be helpful can be found [here](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources).
+A list of resources that may be helpful can be found [here](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources) and follow stylistic guidelines as seen [here](https://github.com/NatSR4/Exalendar/wiki/Style-Guidelines).
