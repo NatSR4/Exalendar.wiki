@@ -20,9 +20,11 @@ the diagram above. After executing those you will need to create credentials for
 each user. Users will have to put there credentials in a file named ".env" that
 has the following text
 
-DB_HOST=*sql_host*
-DB_USER=*sql_username*
-DB_PSWD=*sql_password*
+DB_HOST=\*sql_host\*
+
+DB_USER=\*sql_username\*
+
+DB_PSWD=\*sql_password\*
 
 Make sure these files are included in the gitignore (they should already be there).
 If you did all of this correctly you should be able to use functions from the tools
