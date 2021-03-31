@@ -12,4 +12,4 @@ Table of Contents:
   * [Contributor Resources](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources)
   * [Style Guidelines](https://github.com/NatSR4/Exalendar/wiki/Style-Guidelines)
   * [Code of Conduct](https://github.com/NatSR4/Exalendar/wiki/Code-of-Conduct)
-  * Database Use
+  * [Database Use](https://github.com/NatSR4/Exalendar/wiki/Database-Use)
