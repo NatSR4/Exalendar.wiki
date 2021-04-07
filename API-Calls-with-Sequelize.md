@@ -12,36 +12,51 @@ fetch('http://localhost:8000/signup', {
     body: JSON.stringify(signupCredentials)
 })
 ```
-Provide each post request with a body with details as specified below
+Provide each post request with a body with details as specified below. For example, the above request may have a body that looks like:
+```
+signupCredentials = {
+    firstname: "Ex",
+    lastname: "Alendar",
+    email: "exalendar@rpi.edu",
+    password: "exalendar123"
+}
+```
 
 # POST
 ### `/signup`
 Signs a user up with the provided details.
+
 Parameters:
 * firstname: New user's first name
 * lastname: New user's last name
 * inputEmail: New user's email
 * password: New user's password
+
 Returns:
 * signup: true if signup was successful
 
 ### `/login`
 Attempts to log a user in with the provided login details.
+
 Parameters:
 * inputEmail: User's email
 * password: User's password
+
 Returns:
 * verified: true if login was successful
 
 ### `/get_events`
 Returns an array of events that the given userid has.
+
 Parameters:
 * userid: User's id
+
 Returns:
 * result: array of events
 
 ### `/add_events`
 Attempts to add an event to the database with the provided details.
+
 Parameters:
 * classid: The id of the class the event belongs to
 * eventid: The event's unique id (TODO: This should be generated instead of provided)
@@ -52,6 +67,7 @@ Parameters:
 
 ### `/update_event`
 Attempts to update an event in the database with the provided details. Any of these parameters can be null, and would therefore be kept the same as the original entry.
+
 Parameters:
 * eventid: The event's unique id
 * eventtype: The new event type (exam, homework, etc.)
