@@ -42,4 +42,6 @@ defined in .env, so you can use those to run the following command:
 ```
 sequelize-auto -h [host] -d [database name] -u [username] -x [password] --dialect mysql -o Database/models/
 ```
-Refer to the sequelize-auto readme for more information.
+Refer to the sequelize-auto README for more information.
+
+The API calls that have been defined can be found [here](https://github.com/NatSR4/Exalendar/wiki/API-Calls-with-Sequelize)
