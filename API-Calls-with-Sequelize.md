@@ -75,5 +75,11 @@ Parameters:
 * eventdescription: The event's new description as provided by the user
 * eventdate: The new date AND time of when the event occurs
 
+### `/delete_event`
+Attempts to delete an event in the database with the provided eventid.
+
+Parameters:
+* eventid: The event's unique id
+
 # GET
 Currently all get requests are sending files (.html pages) which aren't being used as of now.
