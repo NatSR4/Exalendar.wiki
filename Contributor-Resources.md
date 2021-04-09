@@ -15,9 +15,6 @@ These websites contain information about how to use Node JS:
 >
 > https://hackernoon.com/your-node-js-authentication-tutorial-is-wrong-f1a3bf831a46
 
-This website contains information about how to create a todo list:
-> https://todoist.com/business
-
 This website shows how to create a recurring event for a calendar:
 > https://stackoverflow.com/questions/5183630/calendar-recurring-repeating-events-best-storage-method
 
