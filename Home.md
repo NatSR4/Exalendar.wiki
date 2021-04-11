@@ -14,3 +14,5 @@ Table of Contents:
   * [Code of Conduct](https://github.com/NatSR4/Exalendar/wiki/Code-of-Conduct)
   * [Database Use](https://github.com/NatSR4/Exalendar/wiki/Database-Use)
   * [API Calls with Sequelize](https://github.com/NatSR4/Exalendar/wiki/API-Calls-with-Sequelize)
+* Users
+  * [Profile Setup & Login] (https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
