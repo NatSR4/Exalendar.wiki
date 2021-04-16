@@ -7,6 +7,11 @@ For basic code-writing, follow these in general:
 * camelCase for variables and function definitions
 * Limit lines to 80 characters (Soft limit)
 
+### Javascript
+
 In general, we follow the JavaScript style guide as written by Google [here](https://google.github.io/styleguide/jsguide.html), with the exception of:
 * Filenames, which are generally camelCase
-* 
+
+### HTML / CSS
+
+In general, we follow the HTML/CSS style guide as written by Google [here](https://google.github.io/styleguide/htmlcssguide.html).
