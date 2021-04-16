@@ -10,4 +10,4 @@ Please be descriptive with your pull requests:
 
 A list of resources that may be helpful can be found in [Contributor Resources](https://github.com/NatSR4/Exalendar/wiki/Contributor-Resources).
 
-Please follow the [Style Guidelines]((https://github.com/NatSR4/Exalendar/wiki/Style-Guidelines) whenever possible.
+Please follow the [Style Guidelines](https://github.com/NatSR4/Exalendar/wiki/Style-Guidelines) whenever possible.
