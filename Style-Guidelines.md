@@ -6,6 +6,7 @@ For basic code-writing, follow these in general:
 * Braces closing with on a newline after the last line of a function, conditional, etc.
 * camelCase for variables and function definitions
 * Limit lines to 80 characters (Soft limit)
+* Comment functions and code as much as possible
 
 ### Javascript
 
