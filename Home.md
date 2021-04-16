@@ -15,8 +15,8 @@ Table of Contents:
   * [Database Use](https://github.com/NatSR4/Exalendar/wiki/Database-Use)
   * [API Calls with Sequelize](https://github.com/NatSR4/Exalendar/wiki/API-Calls-with-Sequelize)
 * Users
-  * [Profile Setup & Login] (https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Importing Courses] (PLACEHOLDING LINK)
+  * [Profile Setup & Login](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Importing Courses](PLACEHOLDING LINK)
   * [Updating Courses]
   * [Personal Calendar]
   * [User Roles]
