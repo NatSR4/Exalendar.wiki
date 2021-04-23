@@ -20,8 +20,8 @@ Table of Contents:
   * [Updating Courses]
   * [Personal Calendar]
   * [User Roles]
-    * [Student] <-- Not quite sure how to link to a page, but within that page link to a specific line
-    * [Instructor] <---| (same as above)
+    * [Student] <!-- Not quite sure how to link to a page, but within that page link to a specific line -->
+    * [Instructor] <!-- -| (same as above) -->
 * Calendar
   * [Adding Events]
   * [Time Spans]
