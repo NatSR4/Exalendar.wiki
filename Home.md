@@ -25,8 +25,8 @@ Table of Contents:
   * [Updating Courses](https://github.com/NatSR4/Exalendar/wiki/Updating-Courses)
   * [Personal Calendar](https://github.com/NatSR4/Exalendar/wiki/Personal-Calendar)
   * [User Roles](https://github.com/NatSR4/Exalendar/wiki/User-Roles)
-    * [Student](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- Not quite sure how to link to a specific line -->
-    * [Instructor](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- -| (same as above) -->
+    * [Student](https://github.com/NatSR4/Exalendar/wiki/User-Roles#student)<!-- Not quite sure how to link to a specific line -->
+    * [Instructor](https://github.com/NatSR4/Exalendar/wiki/User-Roles#instructor)<!-- -| (same as above) -->
 #### Calendar
   * [Events](https://github.com/NatSR4/Exalendar/wiki/Events)
   * [Time Periods](https://github.com/NatSR4/Exalendar/wiki/Time-Periods)
