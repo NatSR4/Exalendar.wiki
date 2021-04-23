@@ -28,7 +28,7 @@ Table of Contents:
     * [Student](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- Not quite sure how to link to a specific line -->
     * [Instructor](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- -| (same as above) -->
 #### Calendar
-  * [Adding Events](https://github.com/NatSR4/Exalendar/wiki/Adding-Events)
+  * [Events](https://github.com/NatSR4/Exalendar/wiki/Events)
   * [Time Periods](https://github.com/NatSR4/Exalendar/wiki/Time-Periods)
   * [ETC.]
 ####  Reporting
