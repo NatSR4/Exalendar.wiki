@@ -8,5 +8,7 @@ By going into your Calendar settings, under _[INSERT NAME]_ <!-- This should act
 ### Removing or Adding Courses [Instructors]
 
 Instructors have the same functionalities if they wish to add their courses to their calendar like a normal user. 
-
+<!--
+Should be like a page for adding a course with additional optional information & settings or something in the future. To start should just be a simple add option though, don't bite off too much to chew.
+-->
 But, instructors also have additional powers, such as adding and removing courses by CRN into and out of the Exalendar System. Adding a new course requires the Instructor to be verified as being an Instructor of that course or having been given special permissions otherwise. Removing a course also requires the Instructor to be verified as being an Instructor or having special permissions. <!-- [Doing so should send a confirmation email to the main Instructor to verify. Or if for some reason the Instructor is no longer present, Exalendar staff can be contacted to do so themselves] -->
