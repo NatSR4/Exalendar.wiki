@@ -21,16 +21,16 @@ Table of Contents:
 ***
 ### Users
   * [Profile Setup & Login](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Importing Courses](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- (PLACEHOLDING LINK) -->
-  * [Updating Courses](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Personal Calendar](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [User Roles](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-    * [Student](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- Not quite sure how to link to a page within that page link to a specific line -->
-    * [Instructor](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- -| (same as above) -->
+  * [Importing Courses](https://github.com/NatSR4/Exalendar/wiki/Importing-Courses)
+  * [Updating Courses](https://github.com/NatSR4/Exalendar/wiki/Updating-Courses)
+  * [Personal Calendar](https://github.com/NatSR4/Exalendar/wiki/Personal-Calendar)
+  * [User Roles](https://github.com/NatSR4/Exalendar/wiki/User-Roles)
+    * [Student](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- Not quite sure how to link to a specific line -->
+    * [Instructor](https://github.com/NatSR4/Exalendar/wiki/User-Roles)<!-- -| (same as above) -->
 #### Calendar
-  * [Adding Events](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Time Spans](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Adding Events](https://github.com/NatSR4/Exalendar/wiki/Adding-Events)
+  * [Time Periods](https://github.com/NatSR4/Exalendar/wiki/Time-Periods)
   * [ETC.]
 ####  Reporting
-  * [Submitting User Feedback](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Bug Reporting](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Submitting User Feedback](https://github.com/NatSR4/Exalendar/wiki/Submitting-User-Feedback)
+  * [Bug Reporting](https://github.com/NatSR4/Exalendar/wiki/Bug-Reporting)
