@@ -21,16 +21,16 @@ Table of Contents:
 ***
 ### Users
   * [Profile Setup & Login](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
-  * [Importing Courses] <!-- (PLACEHOLDING LINK) -->
-  * [Updating Courses]
-  * [Personal Calendar]
-  * [User Roles]
-    * [Student] <!-- Not quite sure how to link to a page, but within that page link to a specific line -->
-    * [Instructor] <!-- -| (same as above) -->
+  * [Importing Courses](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- (PLACEHOLDING LINK) -->
+  * [Updating Courses](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Personal Calendar](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [User Roles](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+    * [Student](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- Not quite sure how to link to a page within that page link to a specific line -->
+    * [Instructor](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)<!-- -| (same as above) -->
 #### Calendar
-  * [Adding Events]
-  * [Time Spans]
+  * [Adding Events](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Time Spans](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
   * [ETC.]
 ####  Reporting
-  * [Submitting User Feedback]
-  * [Bug Reporting]
+  * [Submitting User Feedback](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
+  * [Bug Reporting](https://github.com/NatSR4/Exalendar/wiki/Profile-Setup-&-Login)
