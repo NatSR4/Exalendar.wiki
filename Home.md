@@ -30,7 +30,6 @@ Table of Contents:
 #### Calendar
   * [Events](https://github.com/NatSR4/Exalendar/wiki/Events)
   * [Time Periods](https://github.com/NatSR4/Exalendar/wiki/Time-Periods)
-  * [ETC.]
 ####  Reporting
   * [Submitting User Feedback](https://github.com/NatSR4/Exalendar/wiki/Submitting-User-Feedback)
   * [Bug Reporting](https://github.com/NatSR4/Exalendar/wiki/Bug-Reporting)
