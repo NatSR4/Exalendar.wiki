@@ -1,0 +1,5 @@
+There is currently a workflow setup specifically for testing the Node.js aspect of the project. There is a [YAML file](https://github.com/NatSR4/Exalendar/blob/master/.github/workflows/node.js.yml) that defines the action, and runs steps in this order whenever a push or pull request is made:
+* Make a .env file locally, with details defined within the .yml itself
+  * NOTE: These details should be dependent on wherever the database is currently being hosted. As such its details may change until a permanent location for the database is found, and the action may be disabled until then.
+* With the given .env file, run the server and test it through `npm run ci` as defined in [package.json](https://github.com/NatSR4/Exalendar/blob/master/package.json).
+  * Testing is defined in [ProfessorPages/APITest.js](https://github.com/NatSR4/Exalendar/blob/master/ProfessorPages/APITest.js), which makes several calls through the [rest API](https://github.com/NatSR4/Exalendar/wiki/API-Calls-with-Sequelize).
