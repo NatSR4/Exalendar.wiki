@@ -3,6 +3,7 @@ When using these communication channels, please uphold to the following (which d
 * Use welcoming language
 * Be respectful of different viewpoints
 * Accept constructive criticism
+
 And do not:
 * Insult or harass, privately or publicly
 * Do anything that can be considered inappropriate in the given setting
