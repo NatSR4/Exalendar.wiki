@@ -7,3 +7,5 @@ When using these communication channels, please uphold to the following (which d
 And do not:
 * Insult or harass, privately or publicly
 * Do anything that can be considered inappropriate in the given setting
+
+If you see inappropriate behavior at all, please let us know in the [discussions forum](https://github.com/NatSR4/Exalendar/discussions).
