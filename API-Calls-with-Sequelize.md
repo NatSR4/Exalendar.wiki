@@ -59,7 +59,6 @@ Attempts to add an event to the database with the provided details.
 
 Parameters:
 * classid: The id of the class the event belongs to
-* eventid: The event's unique id (TODO: This should be generated instead of provided)
 * eventtype: The event type (exam, homework, etc.)
 * eventtitle: The event's title as provided by the user
 * eventdescription: The event's description as provided by the user
