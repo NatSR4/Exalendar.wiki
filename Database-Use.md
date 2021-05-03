@@ -7,7 +7,12 @@ https://sequelize.org/master/
 https://github.com/sequelize/sequelize-auto/blob/master/README.md
 
 A diagram of the database relationships is available here:
+
 https://dbdiagram.io/d/608317c5b29a09603d11e433
+
+We are currently experimenting instead with using uuids for users, which requires them to be represented as varchar. Related implementation is in branch Professor-sites. The diagram can be found here:
+
+https://dbdiagram.io/d/608fa369b29a09603d1319be
 
 Originally the database was held on a raspberrypi running a MySQL server. This
 probably won't exist in the future so you'll have to find a new way to host it.
