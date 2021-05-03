@@ -3,8 +3,8 @@ uses a MySQL database, and sequelize as an ORM. We use sequelize-auto to generat
 sequelize models.
 
 Helpful Documentation:
-https://sequelize.org/master/
-https://github.com/sequelize/sequelize-auto/blob/master/README.md
+* https://sequelize.org/master/
+* https://github.com/sequelize/sequelize-auto/blob/master/README.md
 
 A diagram of the database relationships is available here:
 
